@@ -9,4 +9,4 @@ Je travaille en gestion de projet, en développement web et en R&D. J’ai comme
 - [Certification-Tuto](https://github.com/slaunes/Certification-Tuto) — projet d’API REST pour gérer les avis, les clients et les voyages.
 - [PHP_ROUND_HALF](https://github.com/slaunes/PHP_ROUND_HALF) — utilitaire PHP d’arrondi par pas de 0,5.
 
-[Retrouve-moi sur LinkedIn](https://www.linkedin.com/in/stephan-launes/).
+[Retrouvez-moi sur LinkedIn](https://www.linkedin.com/in/stephan-launes/).

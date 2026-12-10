@@ -10,6 +10,9 @@ Aujourd’hui, je conçois et développe des solutions logicielles sur mesure ai
 
 Découvrez mon parcours, mes projets et mes prototypes sur [mon portfolio](https://slaunes.github.io/).
 
+- [Sauvilo](https://slaunes.github.io/#sauvilo) — application macOS pour sauvegarder et restaurer des données, notamment depuis iCloud et Amazon S3.
+- [Atelier-BIM](https://slaunes.github.io/#atelier-bim) — visualisation 3D et inspection de maquettes IFC, avec une turbine de démonstration.
+
 ## Contact
 
 [Retrouvez-moi sur LinkedIn](https://www.linkedin.com/in/stephan-launes/).

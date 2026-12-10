@@ -1,9 +1,15 @@
 # Stephan Launes
 
-Je travaille en gestion de projet, en développement web et en R&D. J’ai commencé comme graphiste, puis comme technicien certifié Apple, avant de passer au développement web PHP, côté front-end et back-end. Aujourd’hui, je conçois des logiciels et du matériel pour des objets connectés.
+À la croisée de la gestion de projet, du développement informatique et de la recherche et développement (R&D), mon parcours associe créativité, expertise technique et innovation.
+
+Initialement graphiste, puis technicien certifié Apple, je me suis progressivement orienté vers le développement web full-stack (front-end et back-end) et le développement d’applications.
+
+Aujourd’hui, je conçois et développe des solutions logicielles sur mesure ainsi que des objets connectés (IoT). J’interviens à chaque étape du processus de conception, de l’analyse des besoins et de la rédaction du cahier des charges jusqu’au prototypage et à la preuve de concept (PoC).
 
 ## Portfolio
 
-Découvrez mon parcours et mes prototypes sur [mon portfolio](https://slaunes.github.io/).
+Découvrez mon parcours, mes projets et mes prototypes sur [mon portfolio](https://slaunes.github.io/).
+
+## Contact
 
 [Retrouvez-moi sur LinkedIn](https://www.linkedin.com/in/stephan-launes/).
